@@ -20,11 +20,11 @@ swipl -s tests/tests.pl -g run_all_tests -t halt
 rule-based-hardware-expert-system/
 ├── tests/
 │   └── tests.pl                            - Unit tests
+├── LICENSE                                 - GPL-3.0 licence
+├── README.md                               - Documentation
 ├── inference_engine.pl                     - Prolog rules for response handling
 ├── knowledge_base.pl                       - Prolog database of potential diagnoses
-├── LICENSE                                 - GPL-3.0 licence
-├── main.pl                                 - Main script entrypoint
-└── README.md                               - Documentation
+└── main.pl                                 - Main script entrypoint
 ```
 
 # Author
